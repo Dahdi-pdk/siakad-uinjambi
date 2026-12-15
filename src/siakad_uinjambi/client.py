@@ -12,7 +12,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urljoin
 from urllib.request import HTTPCookieProcessor, Request, build_opener
 
-from .exceptions import AuthenticationError, KrsError
+from .exceptions import AuthenticationError, KrsError, SiakadError
 
 BASE_URL = "https://akademik.uinjambi.ac.id"
 LOGIN_PATH = "/open_login"
