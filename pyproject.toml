@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siakad-uinjambi"
+version = "0.1.0"
+description = "Klien Python untuk login dan mencetak KRS dari SIAKAD UIN Jambi."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+keywords = ["siakad", "uin-jambi", "krs", "akademik"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Education",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Dahdi-pdk/siakad-uinjambi"
+Repository = "https://github.com/Dahdi-pdk/siakad-uinjambi"
+Issues = "https://github.com/Dahdi-pdk/siakad-uinjambi/issues"
+
+[project.scripts]
+siakad-uinjambi = "siakad_uinjambi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
